@@ -15,7 +15,7 @@
 <meta property="og:title" content="Фонд имени Дважды Героя Российской Федерации М.Е. Гудкова «Варяг»">
 <meta property="og:description" content="Биография Героя, работа фонда, проекты, новости и фотогалерея.">
 <meta property="og:image" content="https://fondvaryag.ru/assets/hero-banner-1200.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "Благотворительный фонд имени дважды Героя Гудкова М.Е. «Варяг»", "alternateName": ["Фонд «Варяг»", "Фонд имени Дважды Героя Российской Федерации М.Е. Гудкова", "Фонд Гудкова"], "url": "https://fondvaryag.ru/", "logo": "https://fondvaryag.ru/assets/logo-varyag-black.png", "image": "https://fondvaryag.ru/assets/hero-banner-1200.jpg", "description": "Фонд имени Дважды Героя Российской Федерации Михаила Евгеньевича Гудкова: сохранение памяти о Герое, патриотические и спортивные проекты, документальный фильм «155 шагов по лезвию», комикс «Варяг».", "email": "fondvaryag@mail.ru", "taxID": "2540297127", "address": {"@type": "PostalAddress", "streetAddress": "Архангельская ул., д. 10, к. 2", "addressLocality": "Владивосток", "addressRegion": "Приморский край", "postalCode": "690042", "addressCountry": "RU"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "Благотворительный фонд имени дважды Героя России Гудкова М.Е. «Варяг»", "alternateName": ["Фонд «Варяг»", "Фонд имени Дважды Героя Российской Федерации М.Е. Гудкова", "Фонд Гудкова"], "url": "https://fondvaryag.ru/", "logo": "https://fondvaryag.ru/assets/logo-varyag-black.png", "image": "https://fondvaryag.ru/assets/hero-banner-1200.jpg", "description": "Фонд имени Дважды Героя Российской Федерации Михаила Евгеньевича Гудкова: сохранение памяти о Герое, патриотические и спортивные проекты, документальный фильм «155 шагов по лезвию», комикс «Варяг».", "email": "fondvaryag@mail.ru", "taxID": "2540297127", "address": {"@type": "PostalAddress", "streetAddress": "Архангельская ул., д. 10, к. 2", "addressLocality": "Владивосток", "addressRegion": "Приморский край", "postalCode": "690042", "addressCountry": "RU"}}</script>
 <style>
 @font-face{font-family:Forum;src:url(fonts/forum-cyrillic-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:Forum;src:url(fonts/forum-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
@@ -436,10 +436,10 @@ ym(114725752,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <section class="band">
     <div class="wrap words">
       <blockquote>
-        <p>Благотворительный фонд имени дважды Героя Гудкова М.Е. «ВАРЯГ» — это не просто организация, это продолжение жизни Михаила Гудкова в делах, которые совершаются в его честь.</p>
+        <p id="homeLead">Благотворительный фонд имени дважды Героя России Гудкова М.Е. «ВАРЯГ» — это не просто организация, это продолжение жизни Михаила Гудкова в делах, которые совершаются в его честь.</p>
       </blockquote>
       <aside>
-        <p>«Мы рассчитываем, что деятельность фонда позволит сохранить память о Михаиле и о его подвиге, а также обеспечит поддержку тем, кто в ней нуждается, — так же, как это делал он.»</p>
+        <p id="homeQuote">«Мы рассчитываем, что деятельность фонда позволит сохранить память о Михаиле и о его подвиге, а также обеспечит поддержку тем, кто в ней нуждается, — так же, как это делал он.»</p>
         <a class="btn" href="#fund">О работе фонда</a>
       </aside>
     </div>
@@ -557,7 +557,7 @@ ym(114725752,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
       <div><h4>Разделы</h4><ul><li><a href="#bio">Биография</a></li><li><a href="#fund">Работа фонда</a></li><li><a href="#projects">Наши проекты</a></li><li><a href="#gallery">Галерея</a></li><li><a href="#news">Новости</a></li></ul></div>
       <div><h4>Связаться</h4><ul><li><a href="#contacts">Контакты</a></li><li><a href="#contacts">Написать в фонд</a></li></ul></div>
     </div>
-    <div class="f-bot"><span>© 2026 Фонд имени М.Е. Гудкова</span><a href="privacy.html">Политика конфиденциальности</a></div>
+    <div class="f-bot"><span>© 2026 Фонд имени дважды Героя России Гудкова М.Е. «Варяг»</span><a href="privacy.html">Политика конфиденциальности</a><span>Разработан с душой студией <a href="https://ysddev.com" target="_blank" rel="noopener">YSD DEV</a></span></div>
   </div>
 </footer>
 
@@ -614,7 +614,7 @@ function route(){
   if((m=h.match(/^news-(\d+)$/))){
     const n = NEWS.find(x=>x.id==m[1]);
     if(n){ v='article'; key='news'; title=n.title;
-      document.getElementById('newsOne').innerHTML = `<time datetime="${esc(n.date)}">${fmt(n.date)}</time><h1>${esc(n.title)}</h1>${n.image?`<img class="news-img" src="${esc(n.image)}" alt="">`:''}${paras(n.text).map(t=>`<p>${esc(t)}</p>`).join('')}`; }
+      document.getElementById('newsOne').innerHTML = `<time datetime="${esc(n.date)}">${fmt(n.date)}</time><h1>${esc(n.title)}</h1>${n.image?`<img class="news-img" src="${esc(n.image)}" alt="">`:''}${paras(n.text).map(t=>`<p>${esc(t)}</p>`).join('')}${mediaHTML(null, SETS['news'+n.id]=(n.photos||[]).filter(x=>x&&x.image).map(x=>({src:x.image, cap:x.caption||n.title})), 'news'+n.id)}`; }
   } else if(h==='bio' || (m=h.match(/^bio-([1-5])$/))){
     v='bio'; key='bio'; const n = m ? m[1] : '1';
     document.querySelectorAll('.chap').forEach(a=>a.hidden = a.dataset.ch!==n);
@@ -680,6 +680,9 @@ function renderProjects(){
 function renderFund(f){
   document.getElementById('fundLead').textContent = f.lead||'';
   document.getElementById('fundQuote').textContent = f.quote||'';
+  /* Главная берёт те же тексты, что «Работа фонда» в админке */
+  if(f.lead) document.getElementById('homeLead').textContent = f.lead;
+  if(f.quote) document.getElementById('homeQuote').textContent = f.quote;
   document.getElementById('fundDirs').innerHTML = (f.directions||[]).map(d=>`<article><h3>${esc(d.title)}</h3><p>${esc(d.text)}</p></article>`).join('');
   const items=(f.items||[]).filter(x=>x&&x.title);
   document.getElementById('fundItems').innerHTML = items.length ? `<h2 class="h-sec fund-h">Дела фонда</h2>` + items.map((it,k)=>{
