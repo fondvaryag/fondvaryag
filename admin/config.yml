@@ -53,8 +53,17 @@ collections:
             fields:
               - { name: title, label: Заголовок, widget: string }
               - { name: date, label: Дата, widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false }
-              - { name: image, label: "Фото (необязательно)", widget: image, required: false }
+              - { name: image, label: "Главное фото (необязательно)", widget: image, required: false }
               - { name: text, label: "Текст (абзацы — через пустую строку)", widget: text }
+              - name: photos
+                label: "Ещё фото (необязательно, под текстом)"
+                label_singular: фото
+                widget: list
+                required: false
+                summary: "{{fields.caption}}"
+                fields:
+                  - { name: image, label: Фото, widget: image }
+                  - { name: caption, label: "Подпись (необязательно)", widget: string, required: false }
 
       - name: gallery
         label: Галерея
@@ -85,8 +94,8 @@ collections:
         file: content/fund.json
         format: json
         fields:
-          - { name: lead, label: "Главная фраза вверху страницы", widget: text }
-          - { name: quote, label: "Цитата под ней", widget: text, required: false }
+          - { name: lead, label: "Главная фраза (показывается на главной и в «Работе фонда»)", widget: text }
+          - { name: quote, label: "Цитата под ней (тоже на главной и в «Работе фонда»)", widget: text, required: false }
           - name: directions
             label: Направления работы
             label_singular: направление
